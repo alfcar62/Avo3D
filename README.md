@@ -12,4 +12,4 @@ Modello tridimensionale interattivo degli spazi interni dell'**Istituto di Istru
 2. Clicca su **Project → Open from URL** (oppure **Open project** se hai scaricato il file).
 3. Incolla il link diretto (Raw) al file di progetto di questo repository:
    ```text
-**[Apri la mappa 3D interattiva nel browser](https://alfcar62.github.io/Avo3D/)**
+**[Apri la mappa 3D interattiva nel browser](https://alfcar62.github/Avo3D/)**
