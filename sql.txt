@@ -1,0 +1,9 @@
+SELECT 
+  *,
+  TRY_CAST(regexp_extract(CAST(level AS VARCHAR), '^-?[0-9]+(\.[0-9]+)?') AS DOUBLE) * 4.0 AS base_m,
+  (TRY_CAST(regexp_extract(CAST(level AS VARCHAR), '-?[0-9]+(\.[0-9]+)?$') AS DOUBLE) + 1) * 4.0 AS top_m
+FROM avogadro_indoor
+WHERE level IS NOT NULL
+  AND TRIM(CAST(level AS VARCHAR)) <> ''
+  AND ST_GeometryType(geom) IN ('POLYGON', 'MULTIPOLYGON')
+  AND TRY_CAST(regexp_extract(CAST(level AS VARCHAR), '^-?[0-9]+(\.[0-9]+)?') AS DOUBLE) IS NOT NULL
