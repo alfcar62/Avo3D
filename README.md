@@ -8,7 +8,5 @@ Modello tridimensionale interattivo degli spazi interni dell'**Istituto di Istru
 - **Layer dedicati per piano ed etichette:** possibilità di accendere o spegnere i singoli piani, visualizzare i nomi/numeri delle aule e ispezionare gli attributi OSM.
 
 ## Come aprire la mappa in GeoLibre
-1. Vai su **[GeoLibre](https://geolibre.org)** (o apri la tua istanza locale).
-2. Clicca su **Project → Open from URL** (oppure **Open project** se hai scaricato il file).
-3. Incolla il link diretto (Raw) al file di progetto di questo repository:
+ Incolla il link diretto (Raw) al file di progetto di questo repository:
    **https://alfcar62.github.io/Avo3D/Avo3D.html**
